@@ -4,6 +4,21 @@ Mac向けの超シンプルなメニューバー常駐型タイムカードア�
 
 出勤・退勤・休憩の打刻のみに特化し、極限まで摩擦を減らした設計です。完全オフライン・ローカル完結で動作します。
 
+<table align="center">
+  <tr>
+    <th>出勤前</th>
+    <th>勤務中</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/images/state-before.png" alt="出勤前のメニューバーとメニュー" width="300"></td>
+    <td align="center"><img src="docs/images/state-working.png" alt="勤務中のメニューバーとメニュー" width="300"></td>
+  </tr>
+  <tr>
+    <td align="center">メニューバーの時計は<b>白抜き</b><br><kbd>出勤</kbd> でタイマー開始</td>
+    <td align="center">打刻すると時計が<b>黒</b>に変わる<br><kbd>休憩</kbd> と <kbd>退勤</kbd> が押せる</td>
+  </tr>
+</table>
+
 ## Features
 
 - **メニューバー常駐** - Dockに表示されず、メニューバーからワンクリックで操作
