@@ -4,9 +4,13 @@ Mac向けの超シンプルなメニューバー常駐型タイムカードア�
 
 出勤・退勤・休憩の打刻のみに特化し、極限まで摩擦を減らした設計です。完全オフライン・ローカル完結で動作します。
 
-| 出勤前 | 勤務中 |
-| :---: | :---: |
-| <img src="docs/images/menu-idle.png" alt="出勤前のメニュー（出勤ボタンのみ表示）" width="254"> | <img src="docs/images/menu-working.png" alt="勤務中のメニュー（休憩・退勤ボタンとタイマーを表示）" width="259"> |
+<p align="center">
+  <img src="docs/images/menu-idle.png" alt="出勤前のメニュー（出勤ボタンのみ表示）" width="300">
+  <img src="docs/images/menu-working.png" alt="勤務中のメニュー（休憩・退勤ボタンとタイマーを表示）" width="300">
+</p>
+<p align="center">
+  <sub>左: 出勤前　／　右: 勤務中</sub>
+</p>
 
 ## Features
 
