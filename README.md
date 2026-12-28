@@ -4,16 +4,20 @@ Mac向けの超シンプルなメニューバー常駐型タイムカードア�
 
 出勤・退勤・休憩の打刻のみに特化し、極限まで摩擦を減らした設計です。完全オフライン・ローカル完結で動作します。
 
-<div align="center">
-
-| | 出勤前 | 勤務中 |
-| :-- | :-: | :-: |
-| **メニュー** | <img src="docs/images/state-before.png" alt="出勤前のメニューバーとメニュー" width="254"> | <img src="docs/images/state-working.png" alt="勤務中のメニューバーとメニュー" width="254"> |
-| **メニューバーのアイコン** | 白抜きの時計 | 黒く塗りつぶした時計 |
-| **タイマー** | 停止（`00:00:00`） | 実働時間をカウントアップ |
-| **押せるボタン** | `出勤` | `休憩` / `退勤` |
-
-</div>
+<table align="center">
+  <tr>
+    <th>出勤前</th>
+    <th>勤務中</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/images/state-before.png" alt="出勤前のメニューバーとメニュー" width="300"></td>
+    <td align="center"><img src="docs/images/state-working.png" alt="勤務中のメニューバーとメニュー" width="300"></td>
+  </tr>
+  <tr>
+    <td align="center">メニューバーの時計は<b>白抜き</b><br><kbd>出勤</kbd> でタイマー開始</td>
+    <td align="center">打刻すると時計が<b>黒</b>に変わる<br><kbd>休憩</kbd> と <kbd>退勤</kbd> が押せる</td>
+  </tr>
+</table>
 
 ## Features
 
